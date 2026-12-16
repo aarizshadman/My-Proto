@@ -141,11 +141,11 @@ export const Pathways: React.FC = () => {
 
         <div className="pathway-intro">
           <Reveal>
-            <h3 id="pathways-heading">
+            <h2 id="pathways-heading">
               Exploring the frontier?
               <br />
               Two ways to start
-            </h3>
+            </h2>
             <p>
               The path from a blank page to a working system is rarely a straight line.
               I do my best work around people who care about fundamentals — so there are
@@ -170,7 +170,7 @@ export const Pathways: React.FC = () => {
           {PATHWAYS.map((pathway, index) => (
             <Reveal key={pathway.key} delay={index * 110}>
               <div className="pathway-card" data-pathway={pathway.key} tabIndex={0}>
-                <h4>{pathway.title}</h4>
+                <h3>{pathway.title}</h3>
                 <p className="pathway-meta">
                   {pathway.meta.map((m, i) => (
                     <React.Fragment key={m}>

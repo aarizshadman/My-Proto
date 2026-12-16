@@ -30,6 +30,6 @@
 
   <!-- Bottom Details -->
   <line x1="100" y1="480" x2="1100" y2="480" stroke="rgba(242, 242, 238, 0.12)" stroke-width="1"/>
-  <text x="100" y="525" font-family="monospace" font-size="20" fill="#797972">aarizshadman.dev</text>
-  <text x="1100" y="525" font-family="monospace" font-size="20" fill="#797972" text-anchor="end">Bengaluru, India • CS Undergrad</text>
+  <text x="100" y="525" font-family="monospace" font-size="20" fill="#797972">about-aarizshadman.vercel.app</text>
+  <text x="1100" y="525" font-family="monospace" font-size="20" fill="#797972" text-anchor="end">New Delhi, India • CS Undergrad</text>
 </svg>

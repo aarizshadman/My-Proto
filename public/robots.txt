@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aarizshadman.dev/sitemap.xml
+Sitemap: https://about-aarizshadman.vercel.app/sitemap.xml

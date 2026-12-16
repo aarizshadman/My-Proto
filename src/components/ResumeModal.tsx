@@ -88,7 +88,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', fontSize: '0.85rem', color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
               <span>{personal.email}</span>
               <span>github.com/aarizshadman</span>
-              <span>aarizshadman.dev</span>
+              <span>about-aarizshadman.vercel.app</span>
             </div>
           </header>
 

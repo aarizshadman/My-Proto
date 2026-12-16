@@ -2006,6 +2006,7 @@ section:last-of-type {
   padding: 1.25rem 0 0.5rem;
 }
 
+.pathway-intro h2,
 .pathway-intro h3 {
   font-family: var(--font-serif);
   font-size: clamp(1.85rem, 4.2vw, 2.35rem);
@@ -2062,6 +2063,7 @@ section:last-of-type {
     padding: 2rem 0 1.25rem;
   }
 
+  .pathway-intro h2,
   .pathway-intro h3 {
     font-size: clamp(2.1rem, 3.4vw, 2.6rem);
     margin-bottom: 1.15rem;
@@ -2099,6 +2101,7 @@ section:last-of-type {
   min-width: 0;
 }
 
+.pathway-card h3,
 .pathway-card h4 {
   font-family: var(--font-serif);
   font-size: clamp(1.5rem, 6vw, 1.85rem);
